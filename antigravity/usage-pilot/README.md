@@ -20,7 +20,7 @@ A native Antigravity CLI port of [Schattiges/usage-pilot](https://github.com/Sch
 ## Install
 
 ```bash
-agy plugin install https://github.com/edavidk7/agy-usage-pilot
+agy plugin install https://github.com/edavidk7/agent-plugins/tree/main/antigravity/usage-pilot
 node ~/.gemini/config/plugins/usage-pilot/scripts/setup.ts
 ```
 

@@ -27,19 +27,16 @@ Or inside a Claude Code session:
 
 ### Antigravity CLI
 
-Clone the repository once and install whichever plugins you want:
+Install directly from GitHub:
 
 ```bash
-git clone https://github.com/edavidk7/agent-plugins.git
-cd agent-plugins
+# Task ETA
+agy plugin install https://github.com/edavidk7/agent-plugins/tree/main/antigravity/task-eta
+node ~/.gemini/config/plugins/task-eta/scripts/setup.mjs
 
 # Usage Pilot (status bar chains task-eta automatically if already configured)
-agy plugin install ./antigravity/usage-pilot
+agy plugin install https://github.com/edavidk7/agent-plugins/tree/main/antigravity/usage-pilot
 node ~/.gemini/config/plugins/usage-pilot/scripts/setup.ts
-
-# Task ETA
-agy plugin install ./antigravity/task-eta
-node ~/.gemini/config/plugins/task-eta/scripts/setup.mjs
 ```
 
 > If you install both Antigravity plugins, run `task-eta`'s `setup.mjs` first and `usage-pilot`'s `setup.ts` second so `usage-pilot` automatically chains `task-eta` onto line 2 of the status line.

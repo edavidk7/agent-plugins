@@ -18,7 +18,7 @@ Antigravity doesn't expose a React/Ink spinner hook like Claude Code, so this pl
 ## Install
 
 ```bash
-agy plugin install https://github.com/edavidk7/agy-task-eta
+agy plugin install https://github.com/edavidk7/agent-plugins/tree/main/antigravity/task-eta
 node ~/.gemini/config/plugins/task-eta/scripts/setup.mjs
 ```
 
