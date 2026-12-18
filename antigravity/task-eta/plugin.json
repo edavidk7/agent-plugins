@@ -1,0 +1,28 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "task-eta",
+  "displayName": "Task ETA",
+  "version": "0.1.0",
+  "description": "Histogram of past turn durations in the status line, with estimated progress and time left",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "edavidk7",
+    "url": "https://github.com/edavidk7"
+  },
+  "homepage": "https://github.com/edavidk7/agent-plugins/tree/main/antigravity/task-eta",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edavidk7/agent-plugins"
+  },
+  "license": "MIT",
+  "keywords": [
+    "eta",
+    "histogram",
+    "statusline",
+    "timing"
+  ],
+  "suggestedPrompts": [
+    "Set up the Task ETA status line",
+    "Show my Task ETA turn duration stats"
+  ]
+}

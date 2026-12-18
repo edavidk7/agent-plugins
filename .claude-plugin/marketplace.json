@@ -1,0 +1,15 @@
+{
+  "name": "edavidk7-agent-plugins",
+  "owner": {
+    "name": "edavidk7",
+    "url": "https://github.com/edavidk7"
+  },
+  "description": "Plugins for Claude Code and Antigravity CLI.",
+  "plugins": [
+    {
+      "name": "task-eta",
+      "source": "./claude/task-eta",
+      "description": "Histogram of past turn durations under the spinner, with estimated progress and time left"
+    }
+  ]
+}

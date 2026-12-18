@@ -1,0 +1,10 @@
+{
+  "name": "task-eta",
+  "version": "0.1.0",
+  "description": "Histogram of past turn durations under the spinner, with estimated progress and time left",
+  "author": {
+    "name": "edavidk7",
+    "url": "https://github.com/edavidk7"
+  },
+  "types": "./types/index.d.ts"
+}

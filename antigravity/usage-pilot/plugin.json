@@ -1,0 +1,33 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "usage-pilot",
+  "displayName": "Usage Pilot",
+  "version": "0.1.0",
+  "description": "Token cost, quota burn-rate, prompt-cache warmth, context bloat, preflight, handoff, and cross-device usage analytics for Antigravity CLI.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "edavidk7",
+    "url": "https://github.com/edavidk7"
+  },
+  "homepage": "https://github.com/edavidk7/agent-plugins/tree/main/antigravity/usage-pilot",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edavidk7/agent-plugins"
+  },
+  "license": "MIT",
+  "keywords": [
+    "usage",
+    "tokens",
+    "quota",
+    "cache",
+    "statusline",
+    "preflight",
+    "handoff",
+    "analytics"
+  ],
+  "suggestedPrompts": [
+    "Show my token usage stats with /tokens",
+    "Check my prompt cache status with /cache",
+    "Write a session handoff brief with /handoff"
+  ]
+}
